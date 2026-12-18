@@ -219,7 +219,7 @@ function initCallbackModal() {
   const box = modal.querySelector('.cback');
   const form = modal.querySelector('.cback__form');
   const doneEl = modal.querySelector('.cback__done');
-  const callHref = 'tel:+17814886410'; // CRM number (Voice AI) the submit dials; NAP 978 stays only in JSON-LD
+  const callHref = 'tel:+17814886410'; // CRM number (Voice AI) the submit dials; same number in JSON-LD (GBP primary since 18-12-26)
   let shownAt = Date.now();
   const open = () => { shownAt = Date.now(); modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false'); document.body.classList.add('emodal-open'); };
   const resetBtn = () => { const b = form && form.querySelector('.cback__send'); if (b) { b.disabled = false; } };
